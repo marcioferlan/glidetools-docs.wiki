@@ -1,5 +1,3 @@
-# App Layout
-
 ### app-layout/nav-bars
 Permite ocultar as opções de navegação do app
 
