@@ -29,4 +29,4 @@ Permite alterar o texto do botão, bem como o título mensagem e botões da mens
 
 **Preview**
 
-<img src="http://g.recordit.co/LCkhGhsdAY.gif">
+<img src="https://storage.googleapis.com/glide-prod.appspot.com/uploads-v2/UlkpyRBF4ALvs9EsY0tY/pub/Sc7S4SE2whc611b1w5uD.gif">
