@@ -1,5 +1,3 @@
-# App Layout
-
 ### app-layout/edit-screen
 
 Permite customizar os controles da tela de edição.
