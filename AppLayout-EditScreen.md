@@ -7,8 +7,8 @@ Permite customizar os controles da tela de edição.
 @import '//glidetools.ml/app-layout/edit-screen'
 ```
 
-| Propriedade | Valor | Descrição               |
-| ----------- | ----- | ----------------------- |
+| Propriedade | Valor | Descrição |
+| - | :-: | - |
 | `cancelLabel` | Texto | Altera o texto do botão Cancelar (canto superior esquerdo) |
 | `centerTitle` | N/A | Centraliza o título da tela (em celulares Android)|
 | `doneLabel` | Texto | Altera o texto do botão Fechar (canto superior direito) |
