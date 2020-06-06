@@ -30,4 +30,4 @@ Permite customizar os controles da tela de inclusão.
 
 **Preview**
 
-<img src="http://g.recordit.co/LCkhGhsdAY.gif">
+<img src="https://storage.googleapis.com/glide-prod.appspot.com/uploads-v2/xumhPeR6oJxyMHqGKlnP/pub/jLNW5TjBE8x0MrWvII0i.gif">
