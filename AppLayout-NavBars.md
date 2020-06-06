@@ -7,7 +7,7 @@ Permite ocultar as opções de navegação do app
 ```
 
 | Propriedade | Valor | Descrição |
-| ----------- | ----- | --------- |
+| - | :-: | - |
 | `hideMenu` | N/A | Esconde o menu lateral |
 | `hideTabs` | N/A | Esconde a barra de abas |
 
