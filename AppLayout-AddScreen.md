@@ -7,8 +7,8 @@ Permite customizar os controles da tela de inclusão.
 @import '//glidetools.ml/app-layout/add-screen'
 ```
 
-| Propriedade | Valor | Descrição               |
-| ----------- | ----- | ----------------------- |
+| Propriedade | Valor | Descrição |
+| - | :-: | - |
 | `addLabel` | Texto | Altera o texto do botão Adicionar (canto superior direito) |
 | `cancelLabel` | Texto | Altera o texto do botão Cancelar (canto superior esquerdo) |
 | `centerTitle` | N/A | Centraliza o título da tela (em celulares Android)|
