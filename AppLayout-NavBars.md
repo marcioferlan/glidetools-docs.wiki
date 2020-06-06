@@ -30,4 +30,4 @@ Permite ocultar as opções de navegação do app
 
 **Preview**
 
-<img src="https://res.cloudinary.com/glide/image/fetch/f_auto,w_1125,c_limit/https%3A%2F%2Fstorage.googleapis.com%2Fglide-prod.appspot.com%2Fuploads-v2%2FxumhPeR6oJxyMHqGKlnP%2Fpub%2FrysiYCOvdDY2eWRdBcjg.gif">
+<img src="https://storage.googleapis.com/glide-prod.appspot.com/uploads-v2/xumhPeR6oJxyMHqGKlnP/pub/rysiYCOvdDY2eWRdBcjg.gif">
