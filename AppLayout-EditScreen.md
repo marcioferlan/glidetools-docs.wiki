@@ -30,4 +30,4 @@ Permite customizar os controles da tela de edição.
 
 **Preview**
 
-<img src="http://g.recordit.co/LCkhGhsdAY.gif">
+<img src="https://storage.googleapis.com/glide-prod.appspot.com/uploads-v2/UlkpyRBF4ALvs9EsY0tY/pub/sjBDXgh7KQ3oKqNW48rJ.gif">
