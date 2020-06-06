@@ -1,4 +1,4 @@
-# GlideTools 
+# Glide Tools
 ```html
 </> Extend your Glide apps!
 ```
