@@ -1,5 +1,5 @@
 ### app-layout/nav-bars
-Permite ocultar as opções de navegação do app
+Permite ocultar as opções de navegação do app (menu lateral e barra de abas)
 
 **URL base**
 ```css
