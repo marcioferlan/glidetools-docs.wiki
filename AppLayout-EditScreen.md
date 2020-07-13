@@ -20,7 +20,7 @@ Permite customizar os controles da tela de edição.
 
 - Centralizar e alterar o título da tela
 ```css
-@import '//glidetools.ml/app-layout/edit-screen?centerTitle&title=Adicionar Produto'
+@import '//glidetools.ml/app-layout/edit-screen?centerTitle&title=Editar Produto'
 ```
 
 - Ocultar o botão Cancelar e mudar o texto do botão Fechar
