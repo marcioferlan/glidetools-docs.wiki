@@ -29,4 +29,4 @@ Os serviços podem ser adicionados ao app por meio de um componente Rich Text, s
 
 | App Widgets | Descrição |
 | - | - |
-| [slideshow](AppWidgets-Slideshow) | Cria um slideshow com transição automática para o carrossel imagens do Glide. |
+| [slideshow](AppWidgets-Slideshow) | Cria um slideshow com transição automática de slides a partir de um carrossel imagens do Glide. |
