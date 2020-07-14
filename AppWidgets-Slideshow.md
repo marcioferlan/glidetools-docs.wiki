@@ -9,7 +9,7 @@ Cria um slideshow com transição automática a partir de um carrossel de imagen
 
 | Propriedade | Valor | Descrição |
 | - | :-: | - |
-| `index` | Número | (Obrigatório) Índice do carrossel de imagens a ser utilizado como slideshow |
+| `index` | Número | (Obrigatório) Índice da posição na tela do carrossel de imagens a ser utilizado como slideshow |
 | `slides` | Número | (Obrigatório) Quantidade de imagens existentes no carrossel |
 | `interval` | Número | (Obrigatório) Intervalo em segundos para a transição dos slides |
 
