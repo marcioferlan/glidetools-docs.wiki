@@ -26,3 +26,7 @@ Os serviços podem ser adicionados ao app por meio de um componente Rich Text, s
 | [add-screen](applayout-addscreen) | Permite ocultar ou renomear botões, centralizar e mudar o título da tela, etc. |
 | [edit-screen](AppLayout-EditScreen) | Permite ocultar ou renomear botões, centralizar e mudar o título da tela, etc. |
 | [delete-button](app-layout/delete-button) | Permite alterar o texto do botão, bem como o título mensagem e botões da mensagem de confirmação, etc. |
+
+| App Widgets | Descrição |
+| - | - |
+| [slideshow](appwidgets-slideshow) | Cria um slideshow com transição automática para o carrossel imagens do Glide. |
