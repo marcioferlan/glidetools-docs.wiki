@@ -27,4 +27,4 @@ Cria um slideshow com transição automática a partir de um carrossel de imagen
 
 **Preview**
 
-<img src="https://dl.dropboxusercontent.com/s/8f6s2hlvq4odwf9/AppWidgets-Slideshow.gif?dl=0">
+<img src="https://www.dropbox.com/s/8f6s2hlvq4odwf9/AppWidgets-Slideshow.gif?raw=1">
