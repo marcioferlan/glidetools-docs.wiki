@@ -25,7 +25,7 @@ Os serviços podem ser adicionados ao app por meio de um componente Rich Text, s
 | [nav-bars](applayout-navbars) | Permite ocultar o menu lateral e a barra de abas na parte inferior do app. |
 | [add-screen](applayout-addscreen) | Permite ocultar ou renomear botões, centralizar e mudar o título da tela, etc. |
 | [edit-screen](AppLayout-EditScreen) | Permite ocultar ou renomear botões, centralizar e mudar o título da tela, etc. |
-| [delete-button](AppLayout/DeleteButton) | Permite alterar o texto do botão, bem como o título mensagem e botões da mensagem de confirmação, etc. |
+| [delete-button](AppLayout-DeleteButton) | Permite alterar o texto do botão, bem como o título mensagem e botões da mensagem de confirmação, etc. |
 
 | App Widgets | Descrição |
 | - | - |
