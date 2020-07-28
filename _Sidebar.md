@@ -9,3 +9,7 @@
 
 ### App Widgets
  1. [Slideshow](AppWidgets-Slideshow)
+
+### Support/Donation
+ 1. [PayPal](https://bit.ly/marciofl)
+ 2. [PicPay](https://picpay.me/marcioferlan)
