@@ -25,11 +25,6 @@ Permite definir uma imagem de fundo para o cabeçalho do menu lateral e ocultar 
 @import '//glidetools.ml/app-layout/side-menu?headerHeight=200&headerImage=https://lh5.googleusercontent.com/proxy/ra5lbkGB5wIOwqqe8V3IwCwN7yFX1hVeBOkTAoCfu3ovfV5qpRcBhEHTOJHSE_bO61xQ8A';
 ```
 
-- Oculta o menu lateral e a barra de abas
-```css
-@import '//glidetools.ml/app-layout/nav-bars?hideMenu&hideTabs'
-```
-
 **Preview**
 
 Não disponível ainda
