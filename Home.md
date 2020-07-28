@@ -12,7 +12,7 @@ O projeto GlideTools tem por objetivo estender as funcionalidades do Glide ofere
 Os serviços podem ser adicionados ao app por meio de um componente Rich Text, selecionando a opção Custom e seguem uma mesma estrutura básica:
 
 ```html
-<span style="display:none"/>
+<span/>
 <style>
   @import '//glidetools.ml/nome-do-servico/nome-do-recurso?propriedade1=valor1&propriedade2=valor2';
 </style>
