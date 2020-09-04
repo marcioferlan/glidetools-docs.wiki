@@ -10,6 +10,9 @@
 ### App Widgets
  1. [Slideshow](AppWidgets-Slideshow)
 
+### Analytics
+ 1. [Counter](Analytics-Counter)
+
 ### Buy me a coffee ☕️
  1. [PayPal](https://bit.ly/marciofl)
  2. [PicPay](https://picpay.me/marcioferlan)
